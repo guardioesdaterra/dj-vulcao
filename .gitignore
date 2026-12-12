@@ -22,3 +22,7 @@ dist/
 *~
 
 _site/
+login/_site/
+login/node_modules/
+login/gate-dist/
+login/gate-ui/

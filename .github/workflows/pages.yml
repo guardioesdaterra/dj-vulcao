@@ -16,10 +16,11 @@ jobs:
         with:
           persist-credentials: false
       - name: Build and verify landing-only artifact
-        run: node scripts/build.mjs
+        run: npm ci --ignore-scripts && node scripts/build.mjs
+        working-directory: login
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
-          path: _site
+          path: login/_site
   publish:
     needs: build
     runs-on: ubuntu-latest
