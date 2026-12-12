@@ -1,0 +1,27 @@
+{
+  "name": "@dj-vulcao/library",
+  "version": "0.1.0",
+  "description": "Local track library and waveform analysis module for DJ-VULCAO (desktop). No runtime dependencies; no network access.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./src/library.ts",
+    "./types": "./src/types.ts",
+    "./waveform-client": "./src/waveformClient.ts",
+    "./peaks": "./src/peaks.ts",
+    "./metadata": "./src/metadata.ts",
+    "./storage/memory": "./src/storage/memory.ts",
+    "./storage/idb": "./src/storage/idb.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.6.0",
+    "vitest": "5.1.2",
+    "vite": "8.4.2"
+  }
+}

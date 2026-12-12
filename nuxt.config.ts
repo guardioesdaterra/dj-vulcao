@@ -1,0 +1,1 @@
+export default defineNuxtConfig({ssr:false,devtools:{enabled:false},app:{head:{title:'DJ-VULCÃO | Estúdio',htmlAttrs:{lang:'pt-BR'},meta:[{name:'viewport',content:'width=device-width, initial-scale=1'}]}},css:['~/studio.css'],compatibilityDate:'2026-12-12'})

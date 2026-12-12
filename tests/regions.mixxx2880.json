@@ -1,0 +1,84 @@
+{
+  "_comment": "Rectangular coordinates for an optional, local 2880\u00d71800 comparison. Values are [x, y, width, height]. No pixel/image data.",
+  "canvas": {
+    "width": 2880,
+    "height": 1800,
+    "logical_width": 1440,
+    "logical_height": 900,
+    "scale": 2
+  },
+  "regions": {
+    "toolbar": [
+      0,
+      0,
+      2880,
+      55
+    ],
+    "wave_row_deck1": [
+      0,
+      56,
+      2160,
+      124
+    ],
+    "wave_row_deck2": [
+      0,
+      181,
+      2160,
+      99
+    ],
+    "fx_overview_rack": [
+      2160,
+      56,
+      239,
+      224
+    ],
+    "deck_left": [
+      0,
+      380,
+      781,
+      393
+    ],
+    "mixer_core": [
+      781,
+      380,
+      569,
+      393
+    ],
+    "master_section": [
+      1350,
+      380,
+      210,
+      393
+    ],
+    "deck_right": [
+      1560,
+      380,
+      839,
+      393
+    ],
+    "sampler_mic_aux_row": [
+      0,
+      773,
+      2399,
+      200
+    ],
+    "library_tree_pane": [
+      0,
+      973,
+      375,
+      827
+    ],
+    "library_table": [
+      375,
+      973,
+      2024,
+      827
+    ],
+    "sidebar_settings": [
+      2399,
+      0,
+      481,
+      1800
+    ]
+  }
+}

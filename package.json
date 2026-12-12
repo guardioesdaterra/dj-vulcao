@@ -1,0 +1,36 @@
+{
+  "name": "dj-vulcao",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 127.0.0.1",
+    "build": "nuxt build",
+    "start": "node scripts/start.mjs",
+    "test": "node tests/studio.mjs",
+    "visual": "node tests/visual.mjs",
+    "test:backend": "node tests/backend.mjs",
+    "start:disk": "node scripts/start.mjs --disk",
+    "test:analysis": "node tests/analysis.mjs",
+    "test:pcm4": "node tests/pcm-four-decks.mjs && python tests/pcm-four-decks.py",
+    "test:set": "node tests/dj-set.mjs && python3 tests/dj-set-pcm.py",
+    "test:layout": "node tests/layout-clicks.mjs && node tests/meta-pop.mjs && node tests/cover-rows.mjs && node tests/cover-art.mjs && node tests/cover-io.mjs"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.61.1",
+    "pngjs": "7.0.0"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.0.0 || >=26.0.0"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "8.1.7"
+    },
+    "readdir-glob": {
+      "minimatch": "11.0.12"
+    }
+  }
+}
